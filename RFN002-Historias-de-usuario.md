@@ -33,6 +33,24 @@ Criterios de aceptación:
 - Las opciones de empaquetado deben estar claramente etiquetadas y describirse de manera precisa.
 - El cliente debe poder cambiar el tipo de empaquetado antes de confirmar el pedido.
 
+HU005: Mensaje adicional
+como cliente, quiero poder escribir un mensaje adicional en una tarjeta para incluir con los libros que voy a enviar en la opción de regalo.
+
+![image](https://user-images.githubusercontent.com/132971811/236992761-30169f0d-88e5-412b-8891-789163abad30.png)
+
+Criterios de aceptación: 
+
+- El cliente debe poder agregar un mensaje adicional en una tarjeta para incluir con los libros que va a enviar como regalo.
+- El campo para escribir el mensaje adicional debe tener un límite de caracteres razonable de hasta 200 caracteres.
+
+HU006: Proceder
+Como cliente, quiero que exista un botón de proceder al pago para continuar a realizar el pago y la confirmación del pedido.
+
+![image](https://user-images.githubusercontent.com/132971811/236992926-14bd5d98-1faf-4997-b621-ea2413157232.png)
+
+
+
+
 
 
 
