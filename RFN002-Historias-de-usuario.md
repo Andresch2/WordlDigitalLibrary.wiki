@@ -2,7 +2,7 @@ Carrito de compras:
 HU003: Funcionalidad del carrito de compras
 como cliente, quiero poder agregar, ver, eliminar y ver los precios de los libros en el carrito de compras, para comprar varios libros al mismo tiempo, ordenar mi carrito de compras y conocer el valor total de mi compra
 
-![image](https://user-images.githubusercontent.com/132971811/236992102-049f84c2-ab61-40e7-8688-29a361fdee3e.png)
+![image](https://user-images.githubusercontent.com/132971811/236994835-a7c6f8b5-23c8-4538-a28f-c986bc7e68a1.png)
 
 Criterios de aceptación:
 
