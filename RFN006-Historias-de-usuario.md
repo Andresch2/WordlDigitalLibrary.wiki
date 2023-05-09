@@ -19,7 +19,7 @@ HU018: Modificar pedido
 
 Como cliente, quiero poder modificar algunos ítems de mi pedido durante el periodo de espera de 90 minutos, para corregir errores o cambiar mi selección.
 
-
+![Container 37 (1)](https://user-images.githubusercontent.com/132971811/236998758-f88c3136-ed96-4381-8823-38ba56de454b.png)
 
 Criterios de aceptación:
 
