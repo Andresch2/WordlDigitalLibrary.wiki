@@ -4,4 +4,4 @@ Scrum se organiza en sprints, que son iteraciones cortas y enfocadas de trabajo 
 
 En Scrum, se utilizan tres roles principales: el Scrum Master, el Propietario del Producto y el Equipo de Desarrollo. El Scrum Master es responsable de guiar al equipo y garantizar que se sigan los principios y prácticas de Scrum. El Propietario del Producto es responsable de definir y priorizar el trabajo del equipo y de asegurarse de que el producto cumpla con las necesidades del cliente. El Equipo de Desarrollo es responsable de entregar la funcionalidad durante cada sprint.
 
-En resumen, Scrum es un marco de trabajo ágil que ayuda a los equipos de desarrollo de software a trabajar de manera más eficiente y eficaz para entregar valor al cliente de forma continua.
+En conclusión, Scrum es un marco de trabajo ágil que ayuda a los equipos de desarrollo de software a trabajar de manera más eficiente y eficaz para entregar valor al cliente de forma continua.
