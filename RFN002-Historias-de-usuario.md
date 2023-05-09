@@ -36,7 +36,7 @@ Criterios de aceptación:
 HU005: Mensaje adicional
 como cliente, quiero poder escribir un mensaje adicional en una tarjeta para incluir con los libros que voy a enviar en la opción de regalo.
 
-![image](https://user-images.githubusercontent.com/132971811/236992761-30169f0d-88e5-412b-8891-789163abad30.png)
+![Container 60](https://user-images.githubusercontent.com/132971811/236999573-39824d29-0c95-4bd1-bbb4-b42b18e42354.png)
 
 Criterios de aceptación: 
 
