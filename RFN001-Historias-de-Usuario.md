@@ -5,6 +5,7 @@ Como cliente, quiero poder buscar libros por título, autor, ISBN y filtrar los 
 ![Type 1_ Closely match the original screenshot](https://user-images.githubusercontent.com/132971811/236991363-34bd2428-47e9-475d-84d4-ba2cb5ceaa65.png)
 
 Criterios de aceptación:
+
 - La búsqueda debe permitir al menos 60 caracteres para el título, autor o ISBN.
 - La búsqueda debe mostrar resultados relevantes y precisos.
 - Los resultados de la búsqueda deben incluir información básica sobre los libros encontrados, como título, autor y precio.
@@ -13,6 +14,17 @@ Criterios de aceptación:
 - Los resultados de búsqueda deben poder filtrarse por al menos una de las categorías mencionadas (ficción, no ficción, infantil o juvenil).
 - El sistema debe mostrar correctamente los libros que se ajusten al filtro seleccionado.
 
+HU002: Información de libros
+Como cliente, quiero poder ver información detallada sobre los libros, incluyendo su título, tipo de tapa, su autor y su precio.
+
+![as](https://user-images.githubusercontent.com/132971811/236994583-41224dce-2f3d-4dcd-9ec1-988818c18887.png)
+
+Criterios de aceptación:
+
+- La información detallada del libro debe mostrar el título completo, hasta 150 caracteres
+- La información debe incluir el tipo de tapa (tapa dura, tapa blanda, entre otros.).
+- Se debe mostrar el nombre del autor completo, hasta 100 caracteres.
+- El precio debe mostrarse en la moneda local y con el formato adecuado.
 
 
 
