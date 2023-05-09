@@ -2,7 +2,7 @@ Carrito de compras:
 HU003: Funcionalidad del carrito de compras
 como cliente, quiero poder agregar, ver, eliminar y ver los precios de los libros en el carrito de compras, para comprar varios libros al mismo tiempo, ordenar mi carrito de compras y conocer el valor total de mi compra
 
-![Container 60](https://user-images.githubusercontent.com/132971811/236999705-0f040246-d7ae-4a2c-b705-2892ca7083c5.png)
+
 
 Criterios de aceptación:
 
@@ -25,7 +25,7 @@ Criterios de aceptación:
 HU004: Empaquetado
 como cliente, quiero poder seleccionar el tipo de empaquetado de mis pedidos para escoger si es un regalo o es un envió estándar.
 
-![image](https://user-images.githubusercontent.com/132971811/236992475-285adfaa-1766-4be9-82e9-1b66aa89d0d0.png)
+![Container 60](https://user-images.githubusercontent.com/132971811/236999768-50a38541-2408-46b1-8497-bb6f386da18d.png)
 
 Criterios de aceptación:
 
