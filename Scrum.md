@@ -1,0 +1,7 @@
+Scrum es un marco de trabajo ágil utilizado en el desarrollo de software que se centra en la colaboración, la comunicación y la entrega continua de valor al cliente. Scrum se basa en principios empíricos y enfatiza la transparencia, la inspección y la adaptación para alcanzar objetivos comerciales.
+
+Scrum se organiza en sprints, que son iteraciones cortas y enfocadas de trabajo que generalmente duran de una a cuatro semanas. Durante cada sprint, el equipo de desarrollo trabaja para crear una funcionalidad potencialmente entregable, que se presenta en una reunión de revisión al final de cada sprint.
+
+En Scrum, se utilizan tres roles principales: el Scrum Master, el Propietario del Producto y el Equipo de Desarrollo. El Scrum Master es responsable de guiar al equipo y garantizar que se sigan los principios y prácticas de Scrum. El Propietario del Producto es responsable de definir y priorizar el trabajo del equipo y de asegurarse de que el producto cumpla con las necesidades del cliente. El Equipo de Desarrollo es responsable de entregar la funcionalidad durante cada sprint.
+
+En resumen, Scrum es un marco de trabajo ágil que ayuda a los equipos de desarrollo de software a trabajar de manera más eficiente y eficaz para entregar valor al cliente de forma continua.
