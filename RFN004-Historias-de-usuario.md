@@ -3,7 +3,7 @@ Información de envío.
 HU011: Datos de envió
 Como cliente quiero poder introducir el nombre del destinatario, apellidos, Dirección y teléfono.
 
-![image](https://user-images.githubusercontent.com/132971811/236995392-c9a58156-f29e-40c5-b403-246c059df078.png)
+![Type 1_ Closely match the original screenshot (4)](https://user-images.githubusercontent.com/132971811/236999119-923ebdb5-85b2-40a7-9a11-fea865b5ba1d.png)
 
 Criterios de aceptación:
 
@@ -15,7 +15,7 @@ Criterios de aceptación:
 HU012: Despliegue país 
 Como cliente quiero que el sistema me muestre una lista para elegir entre los diferentes países, departamento y ciudad, para enviar el pedido.
 
-![image](https://user-images.githubusercontent.com/132971811/236995590-2dcf036a-6e92-4d25-985e-eacf951ab27a.png)
+![Type 1_ Closely match the original screenshot (3)](https://user-images.githubusercontent.com/132971811/236999164-75b4a532-1db2-4196-8e78-e369177fd2b9.png)
 
 Criterios de aceptación:
 - El sistema debe mostrar una lista de países válidos según los criterios del proveedor de envío.
