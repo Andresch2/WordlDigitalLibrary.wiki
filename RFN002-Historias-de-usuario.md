@@ -22,6 +22,20 @@ Criterios de aceptación:
 - Los precios deben mostrarse en la moneda local del cliente.
 - Los precios deben actualizarse automáticamente si el cliente cambia la cantidad de un libro.
 
+HU004: Empaquetado
+como cliente, quiero poder seleccionar el tipo de empaquetado de mis pedidos para escoger si es un regalo o es un envió estándar.
+
+![image](https://user-images.githubusercontent.com/132971811/236992475-285adfaa-1766-4be9-82e9-1b66aa89d0d0.png)
+
+Criterios de aceptación:
+
+- El cliente debe poder seleccionar el tipo de empaquetado durante el proceso de compra.
+- Las opciones de empaquetado deben estar claramente etiquetadas y describirse de manera precisa.
+- El cliente debe poder cambiar el tipo de empaquetado antes de confirmar el pedido.
+
+
+
+
 
 
 
